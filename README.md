@@ -38,7 +38,7 @@ The code tunes the seven weights `x = [q1, r1, ..., r6]` of a dynamic matrix con
 
 ## Requirements
 
-- MATLAB and Simulink (tested with MATLAB R20XXx) <!-- George: put your version -->
+- MATLAB and Simulink (tested with MATLAB R2026a)
 - Global Optimization Toolbox (`gamultiobj`), Parallel Computing Toolbox (parallel simulations), Statistics and Machine Learning Toolbox
 - [CasADi](https://web.casadi.org/get/) with IPOPT, for `DMC.m`
 - [TS-EMO v4](https://github.com/Eric-Bradford/TS-EMO) (Bradford et al., 2018), not redistributed here. It is needed by the TS-EMO drivers and by the comparison scripts (`paretofront`, hypervolume).
