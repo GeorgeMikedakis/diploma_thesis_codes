@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below and this software archive."
+title: "Code and data for: Model Predictive Control tuning guided by Safe and Sustainable by Design criteria in continuous silver nanoparticle synthesis"
+type: software
+authors:
+  - family-names: Mikedakis
+    given-names: Georgios
+    affiliation: "School of Chemical Engineering, National Technical University of Athens"
+  - family-names: Nikolakopoulos
+    given-names: Athanassios
+    affiliation: "School of Chemical Engineering, National Technical University of Athens"
+  - family-names: Sarimveis
+    given-names: Haralambos
+    affiliation: "School of Chemical Engineering, National Technical University of Athens"
+repository-code: "https://github.com/GeorgeMikedakis/diploma_thesis_codes"
+version: "1.0"
+date-released: "2026-11-27"
+keywords:
+  - model predictive control
+  - controller tuning
+  - safe and sustainable by design
+  - Bayesian optimization
+  - TS-EMO
+  - NSGA-II
+  - silver nanoparticles
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Mikedakis
+      given-names: Georgios
+    - family-names: Nikolakopoulos
+      given-names: Athanassios
+    - family-names: Sarimveis
+      given-names: Haralambos
+  title: "Model Predictive Control tuning guided by Safe and Sustainable by Design criteria in continuous silver nanoparticle synthesis: Evolutionary versus Bayesian multi-objective optimization"
+  journal: "Computers & Chemical Engineering"
+  year: 2026
+  notes: "Submitted. Update with volume, pages and DOI after acceptance."

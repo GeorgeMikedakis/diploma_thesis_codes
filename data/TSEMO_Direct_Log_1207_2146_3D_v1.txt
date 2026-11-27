@@ -1,0 +1,1310 @@
+[12-Jul-2026 21:46:20] <strong>Logging started in: TSEMO_Direct_Log_1207_2146.txt</strong>
+[12-Jul-2026 21:46:20] <strong>Initializing Parallel Pool for TSEMO Workers...</strong>
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 3 workers.
+[12-Jul-2026 21:46:34] <strong>Loading historical dataset for Kennard-Stone Spatial Seeding...</strong>
+[12-Jul-2026 21:46:37] Spatial-Seeded 50 uniform points via Kennard-Stone algorithm.
+[12-Jul-2026 21:46:38] <strong>Configuring TSEMO Algorithm Hyperparameters...</strong>
+[12-Jul-2026 21:46:38] <strong>Launching Direct Simulation Bayesian Optimization...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 22:01:58] Q=11.7242, r=[0.1887, 8.5601, 68.3714, 249.9883, 385.0000, 114.4725], CO2=-0.6689 g, E-factor=18.86 kg/mg, LP=442.57 ug
+[12-Jul-2026 22:04:55] Q=0.8587, r=[0.1110, 0.4473, 0.2522, 0.2181, 0.0149, 1.0931], CO2=1.4584 g, E-factor=18.78 kg/mg, LP=312.17 ug
+
+========================================================================
+[12-Jul-2026 22:05:45] <strong>TSEMO MASTER ITERATION 1 / 50 COMPLETE</strong>
+[12-Jul-2026 22:05:45] Estimated Time Left (ETA): 15h 37m
+[12-Jul-2026 22:05:45] Master MATLAB RAM Usage: 4.09 GB
+[12-Jul-2026 22:05:45] Current Hypervolume Coverage: 67.38%
+========================================================================
+
+[12-Jul-2026 22:05:45] Q=100.1015, r=[0.2755, 0.0944, 300.0000, 12.3365, 0.0091, 50.0582], CO2=2.1752 g, E-factor=18.73 kg/mg, LP=100.99 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         1      33.49       19.25 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 22:16:29] Q=9.0146, r=[94.8682, 0.0040, 0.1360, 0.3937, 0.5603, 209.9755], CO2=-2.4941 g, E-factor=18.94 kg/mg, LP=92.31 ug
+[12-Jul-2026 22:18:21] Q=10.7239, r=[133.8822, 0.0040, 0.0205, 6.4136, 0.0050, 210.0000], CO2=-2.1320 g, E-factor=18.82 kg/mg, LP=41.58 ug
+
+========================================================================
+[12-Jul-2026 22:18:31] <strong>TSEMO MASTER ITERATION 2 / 50 COMPLETE</strong>
+[12-Jul-2026 22:18:31] Estimated Time Left (ETA): 12h 45m
+[12-Jul-2026 22:18:31] Master MATLAB RAM Usage: 4.38 GB
+[12-Jul-2026 22:18:31] Current Hypervolume Coverage: 67.40%
+========================================================================
+
+[12-Jul-2026 22:18:31] Q=16.0927, r=[176.1488, 3.4069, 65.9775, 0.1919, 1.1785, 203.5153], CO2=-1.2226 g, E-factor=18.78 kg/mg, LP=237.30 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         2      67.87       12.65 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 22:31:53] Q=0.3820, r=[0.0040, 0.3711, 300.0000, 7.3575, 0.0050, 1.6486], CO2=0.7571 g, E-factor=18.60 kg/mg, LP=297.57 ug
+[12-Jul-2026 22:31:55] Q=0.4589, r=[0.0045, 1.5679, 300.0000, 11.9000, 0.0050, 1.5036], CO2=1.2265 g, E-factor=18.60 kg/mg, LP=287.27 ug
+
+========================================================================
+[12-Jul-2026 22:33:08] <strong>TSEMO MASTER ITERATION 3 / 50 COMPLETE</strong>
+[12-Jul-2026 22:33:08] Estimated Time Left (ETA): 12h 8m
+[12-Jul-2026 22:33:08] Master MATLAB RAM Usage: 4.42 GB
+[12-Jul-2026 22:33:08] Current Hypervolume Coverage: 67.40%
+========================================================================
+
+[12-Jul-2026 22:33:08] Q=47.5107, r=[0.0697, 0.0040, 237.6385, 27.0303, 0.0102, 210.0000], CO2=0.2468 g, E-factor=18.83 kg/mg, LP=136.39 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         3      65.78       14.63 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 22:44:40] Q=2.3116, r=[0.0215, 0.3839, 0.0050, 11.5881, 0.0099, 144.7007], CO2=-1.2623 g, E-factor=18.66 kg/mg, LP=145.79 ug
+[12-Jul-2026 22:44:50] Q=2.7837, r=[0.0234, 0.2984, 131.9524, 14.1727, 0.4260, 210.0000], CO2=-2.1455 g, E-factor=18.95 kg/mg, LP=323.52 ug
+
+========================================================================
+[12-Jul-2026 22:48:23] <strong>TSEMO MASTER ITERATION 4 / 50 COMPLETE</strong>
+[12-Jul-2026 22:48:23] Estimated Time Left (ETA): 11h 50m
+[12-Jul-2026 22:48:23] Master MATLAB RAM Usage: 4.44 GB
+[12-Jul-2026 22:48:23] Current Hypervolume Coverage: 67.41%
+========================================================================
+
+[12-Jul-2026 22:48:23] Q=29.8331, r=[3.3893, 15.0905, 0.1221, 0.0897, 0.0050, 0.4337], CO2=2.9584 g, E-factor=18.76 kg/mg, LP=52.94 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         4      36.58       15.23 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 23:03:18] Q=2.4529, r=[6.0663, 0.1706, 0.0172, 0.1458, 0.0203, 26.5736], CO2=-1.9272 g, E-factor=18.81 kg/mg, LP=121.17 ug
+[12-Jul-2026 23:04:51] Q=0.1000, r=[300.0000, 0.0213, 1.3308, 0.0087, 0.0050, 24.6590], CO2=-1.7083 g, E-factor=18.81 kg/mg, LP=297.49 ug
+
+========================================================================
+[12-Jul-2026 23:05:40] <strong>TSEMO MASTER ITERATION 5 / 50 COMPLETE</strong>
+[12-Jul-2026 23:05:40] Estimated Time Left (ETA): 11h 51m
+[12-Jul-2026 23:05:40] Master MATLAB RAM Usage: 4.45 GB
+[12-Jul-2026 23:05:40] Current Hypervolume Coverage: 67.41%
+========================================================================
+
+[12-Jul-2026 23:05:40] Q=0.1002, r=[285.3557, 0.2740, 0.0523, 2.2082, 0.0050, 27.8842], CO2=-0.7596 g, E-factor=18.66 kg/mg, LP=362.41 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         5      9.853       17.28 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 23:19:49] Q=3.4667, r=[0.0584, 272.0645, 164.5977, 0.2381, 0.0050, 7.9934], CO2=0.5570 g, E-factor=18.65 kg/mg, LP=139.34 ug
+[12-Jul-2026 23:19:53] Q=1.6657, r=[300.0000, 120.3079, 0.0407, 109.6180, 0.0050, 0.2197], CO2=3.4799 g, E-factor=18.84 kg/mg, LP=128.70 ug
+
+========================================================================
+[12-Jul-2026 23:20:30] <strong>TSEMO MASTER ITERATION 6 / 50 COMPLETE</strong>
+[12-Jul-2026 23:20:30] Estimated Time Left (ETA): 11h 28m
+[12-Jul-2026 23:20:30] Master MATLAB RAM Usage: 4.46 GB
+[12-Jul-2026 23:20:30] Current Hypervolume Coverage: 67.41%
+========================================================================
+
+[12-Jul-2026 23:20:30] Q=2.8237, r=[0.0073, 246.3220, 66.2600, 0.2212, 0.0130, 4.3144], CO2=1.2363 g, E-factor=18.65 kg/mg, LP=207.94 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         6      11.28       14.83 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 23:32:20] Q=0.1000, r=[0.0368, 370.0000, 0.0073, 3.0766, 0.0133, 5.5981], CO2=-1.5347 g, E-factor=18.82 kg/mg, LP=402.39 ug
+[12-Jul-2026 23:32:38] Q=0.8148, r=[300.0000, 18.7163, 0.0050, 250.0000, 0.5898, 8.0387], CO2=0.7576 g, E-factor=18.63 kg/mg, LP=254.91 ug
+
+========================================================================
+[12-Jul-2026 23:33:16] <strong>TSEMO MASTER ITERATION 7 / 50 COMPLETE</strong>
+[12-Jul-2026 23:33:16] Estimated Time Left (ETA): 10h 55m
+[12-Jul-2026 23:33:16] Master MATLAB RAM Usage: 4.47 GB
+[12-Jul-2026 23:33:16] Current Hypervolume Coverage: 67.41%
+========================================================================
+
+[12-Jul-2026 23:33:16] Q=0.1000, r=[0.0393, 370.0000, 0.6951, 2.0640, 0.0178, 5.8246], CO2=-0.8919 g, E-factor=18.76 kg/mg, LP=439.98 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         7      7.241       12.78 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 23:45:22] Q=3.4998, r=[0.0144, 339.4928, 0.0050, 14.5166, 0.0050, 129.3153], CO2=-1.3436 g, E-factor=18.68 kg/mg, LP=133.59 ug
+[12-Jul-2026 23:45:31] Q=6.5842, r=[0.0341, 370.0000, 0.0050, 14.9946, 0.0050, 98.7440], CO2=-0.9865 g, E-factor=18.62 kg/mg, LP=129.24 ug
+
+========================================================================
+[12-Jul-2026 23:46:19] <strong>TSEMO MASTER ITERATION 8 / 50 COMPLETE</strong>
+[12-Jul-2026 23:46:19] Estimated Time Left (ETA): 10h 28m
+[12-Jul-2026 23:46:19] Master MATLAB RAM Usage: 4.47 GB
+[12-Jul-2026 23:46:19] Current Hypervolume Coverage: 67.41%
+========================================================================
+
+[12-Jul-2026 23:46:19] Q=4.5954, r=[20.1274, 370.0000, 0.0050, 13.2931, 0.0050, 109.1187], CO2=-1.1113 g, E-factor=18.70 kg/mg, LP=137.73 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         8      4.272       13.05 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[12-Jul-2026 23:57:33] Q=0.1419, r=[0.0040, 62.8107, 0.0072, 8.2093, 114.5560, 0.3229], CO2=0.1979 g, E-factor=18.85 kg/mg, LP=348.64 ug
+[12-Jul-2026 23:59:06] Q=6.4038, r=[0.0517, 68.5326, 0.0050, 0.8632, 169.8572, 0.1471], CO2=6.6525 g, E-factor=19.01 kg/mg, LP=130.68 ug
+
+========================================================================
+[13-Jul-2026 00:03:38] <strong>TSEMO MASTER ITERATION 9 / 50 COMPLETE</strong>
+[13-Jul-2026 00:03:38] Estimated Time Left (ETA): 10h 24m
+[13-Jul-2026 00:03:38] Master MATLAB RAM Usage: 4.47 GB
+[13-Jul-2026 00:03:38] Current Hypervolume Coverage: 67.41%
+========================================================================
+
+[13-Jul-2026 00:03:38] Q=114.2062, r=[0.1716, 243.5590, 0.0092, 0.1233, 5.0749, 0.0081], CO2=18.4897 g, E-factor=20.53 kg/mg, LP=433.10 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+         9      25.25       17.30 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 00:19:04] Q=9.2190, r=[1.8797, 0.0040, 209.0548, 0.0040, 0.0050, 37.1591], CO2=-2.1431 g, E-factor=18.83 kg/mg, LP=36.57 ug
+[13-Jul-2026 00:19:38] Q=0.1000, r=[1.5742, 0.0040, 300.0000, 0.0728, 0.0050, 15.8721], CO2=-1.6417 g, E-factor=18.79 kg/mg, LP=310.40 ug
+
+========================================================================
+[13-Jul-2026 00:20:14] <strong>TSEMO MASTER ITERATION 10 / 50 COMPLETE</strong>
+[13-Jul-2026 00:20:14] Estimated Time Left (ETA): 10h 14m
+[13-Jul-2026 00:20:14] Master MATLAB RAM Usage: 4.47 GB
+[13-Jul-2026 00:20:14] Current Hypervolume Coverage: 67.48%
+========================================================================
+
+[13-Jul-2026 00:20:14] Q=9.6323, r=[32.2425, 0.1220, 74.1747, 0.5789, 0.0064, 14.5389], CO2=-0.7909 g, E-factor=18.80 kg/mg, LP=86.00 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        10         16       16.63 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 00:35:01] Q=52.2089, r=[300.0000, 0.4145, 0.0203, 0.4425, 385.0000, 210.0000], CO2=-2.2831 g, E-factor=18.90 kg/mg, LP=72.27 ug
+[13-Jul-2026 00:37:00] Q=44.1837, r=[0.6529, 0.4462, 0.0054, 0.2795, 385.0000, 0.3397], CO2=4.6867 g, E-factor=18.96 kg/mg, LP=91.11 ug
+
+========================================================================
+[13-Jul-2026 00:37:08] <strong>TSEMO MASTER ITERATION 11 / 50 COMPLETE</strong>
+[13-Jul-2026 00:37:08] Estimated Time Left (ETA): 10h 4m
+[13-Jul-2026 00:37:08] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 00:37:08] Current Hypervolume Coverage: 67.48%
+========================================================================
+
+[13-Jul-2026 00:37:08] Q=8.9583, r=[0.1150, 0.0539, 0.0381, 0.0040, 0.0050, 210.0000], CO2=-2.0338 g, E-factor=18.80 kg/mg, LP=42.07 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        11      28.85       16.88 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 00:50:50] Q=4.0638, r=[10.1338, 77.2891, 0.0189, 0.0656, 373.5448, 6.4222], CO2=0.9512 g, E-factor=18.74 kg/mg, LP=208.56 ug
+[13-Jul-2026 00:51:26] Q=1.5292, r=[0.0040, 180.2419, 73.4217, 250.0000, 304.5447, 0.0050], CO2=3.2250 g, E-factor=19.88 kg/mg, LP=129.98 ug
+
+========================================================================
+[13-Jul-2026 00:55:15] <strong>TSEMO MASTER ITERATION 12 / 50 COMPLETE</strong>
+[13-Jul-2026 00:55:15] Estimated Time Left (ETA): 9h 57m
+[13-Jul-2026 00:55:15] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 00:55:15] Current Hypervolume Coverage: 67.48%
+========================================================================
+
+[13-Jul-2026 00:55:15] Q=3.4246, r=[0.0040, 136.9241, 300.0000, 0.0690, 385.0000, 0.3137], CO2=12.7971 g, E-factor=19.45 kg/mg, LP=459.04 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        12      27.43       18.12 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 01:05:42] Q=0.1000, r=[0.5978, 0.5181, 13.8843, 1.3637, 306.2994, 64.0819], CO2=-0.2389 g, E-factor=18.64 kg/mg, LP=456.99 ug
+[13-Jul-2026 01:08:59] Q=2.1182, r=[0.4603, 66.4370, 254.7751, 0.0103, 385.0000, 210.0000], CO2=0.0001 g, E-factor=18.53 kg/mg, LP=218.78 ug
+
+========================================================================
+[13-Jul-2026 01:10:12] <strong>TSEMO MASTER ITERATION 13 / 50 COMPLETE</strong>
+[13-Jul-2026 01:10:12] Estimated Time Left (ETA): 9h 39m
+[13-Jul-2026 01:10:12] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 01:10:12] Current Hypervolume Coverage: 67.66%
+========================================================================
+
+[13-Jul-2026 01:10:12] Q=36.1735, r=[1.5509, 139.3463, 0.0496, 32.8795, 121.9677, 2.1937], CO2=6.3308 g, E-factor=18.92 kg/mg, LP=151.89 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        13      21.41       14.94 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 01:22:21] Q=0.2106, r=[5.4740, 370.0000, 300.0000, 11.3662, 59.7419, 0.9637], CO2=0.3879 g, E-factor=18.95 kg/mg, LP=463.12 ug
+[13-Jul-2026 01:23:37] Q=0.2943, r=[5.6801, 362.2697, 136.2251, 0.5307, 0.7187, 50.2420], CO2=-0.8722 g, E-factor=18.79 kg/mg, LP=439.87 ug
+
+========================================================================
+[13-Jul-2026 01:25:10] <strong>TSEMO MASTER ITERATION 14 / 50 COMPLETE</strong>
+[13-Jul-2026 01:25:10] Estimated Time Left (ETA): 9h 21m
+[13-Jul-2026 01:25:10] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 01:25:10] Current Hypervolume Coverage: 67.66%
+========================================================================
+
+[13-Jul-2026 01:25:10] Q=0.1000, r=[300.0000, 370.0000, 0.0050, 0.1858, 166.4126, 64.8462], CO2=-0.5708 g, E-factor=18.63 kg/mg, LP=446.60 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        14      8.559       14.97 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 01:42:17] Q=220.0000, r=[14.7711, 370.0000, 0.0050, 0.0235, 1.6637, 0.9776], CO2=2.4508 g, E-factor=18.89 kg/mg, LP=52.02 ug
+[13-Jul-2026 02:18:33] Q=220.0000, r=[0.1222, 370.0000, 0.0075, 0.0239, 97.9670, 210.0000], CO2=118.6814 g, E-factor=17.49 kg/mg, LP=3241.77 ug
+
+========================================================================
+[13-Jul-2026 02:20:00] <strong>TSEMO MASTER ITERATION 15 / 50 COMPLETE</strong>
+[13-Jul-2026 02:20:00] Estimated Time Left (ETA): 10h 37m
+[13-Jul-2026 02:20:00] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 02:20:00] Current Hypervolume Coverage: 67.66%
+========================================================================
+
+[13-Jul-2026 02:20:00] Q=216.1782, r=[0.0490, 370.0000, 0.0084, 0.0240, 17.4847, 180.8022], CO2=126.4485 g, E-factor=17.68 kg/mg, LP=3384.00 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        15      16.19       54.84 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 02:32:14] Q=104.9457, r=[4.2553, 132.0578, 0.0057, 0.0040, 0.0394, 4.7561], CO2=-1.7787 g, E-factor=18.86 kg/mg, LP=29.43 ug
+[13-Jul-2026 02:33:35] Q=45.0777, r=[8.0478, 36.6192, 0.0294, 0.0041, 0.0925, 21.8589], CO2=-2.2442 g, E-factor=18.88 kg/mg, LP=33.98 ug
+
+========================================================================
+[13-Jul-2026 02:33:41] <strong>TSEMO MASTER ITERATION 16 / 50 COMPLETE</strong>
+[13-Jul-2026 02:33:41] Estimated Time Left (ETA): 10h 10m
+[13-Jul-2026 02:33:41] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 02:33:41] Current Hypervolume Coverage: 67.76%
+========================================================================
+
+[13-Jul-2026 02:33:41] Q=61.8687, r=[1.5156, 20.3799, 0.0223, 0.0040, 0.0632, 4.9230], CO2=-1.9741 g, E-factor=18.87 kg/mg, LP=33.64 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        16       6.32       13.68 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 02:48:41] Q=0.4634, r=[0.5910, 0.0040, 53.1001, 0.0150, 0.0569, 10.3424], CO2=-2.0899 g, E-factor=18.88 kg/mg, LP=218.56 ug
+[13-Jul-2026 02:50:43] Q=220.0000, r=[3.7092, 0.0040, 300.0000, 0.0120, 0.3277, 15.0412], CO2=-1.4922 g, E-factor=18.87 kg/mg, LP=40.08 ug
+
+========================================================================
+[13-Jul-2026 02:51:02] <strong>TSEMO MASTER ITERATION 17 / 50 COMPLETE</strong>
+[13-Jul-2026 02:51:02] Estimated Time Left (ETA): 9h 50m
+[13-Jul-2026 02:51:02] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 02:51:02] Current Hypervolume Coverage: 67.76%
+========================================================================
+
+[13-Jul-2026 02:51:02] Q=220.0000, r=[9.5766, 0.0040, 300.0000, 0.0143, 0.1278, 31.3225], CO2=-1.7095 g, E-factor=18.86 kg/mg, LP=90.79 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        17      6.293       17.35 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 03:02:19] Q=1.6947, r=[0.0723, 0.0040, 300.0000, 0.7401, 9.8706, 16.4500], CO2=-0.2796 g, E-factor=18.73 kg/mg, LP=212.50 ug
+[13-Jul-2026 03:02:25] Q=1.7028, r=[0.0737, 0.0040, 300.0000, 0.7644, 118.0161, 12.9048], CO2=0.0114 g, E-factor=18.73 kg/mg, LP=217.37 ug
+
+========================================================================
+[13-Jul-2026 03:02:29] <strong>TSEMO MASTER ITERATION 18 / 50 COMPLETE</strong>
+[13-Jul-2026 03:02:29] Estimated Time Left (ETA): 9h 21m
+[13-Jul-2026 03:02:29] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 03:02:29] Current Hypervolume Coverage: 67.76%
+========================================================================
+
+[13-Jul-2026 03:02:29] Q=2.0626, r=[0.0436, 0.0040, 266.9019, 0.0443, 0.0107, 24.5413], CO2=-2.0755 g, E-factor=18.83 kg/mg, LP=91.73 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        18      1.365       11.44 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 03:13:42] Q=0.1019, r=[97.6562, 0.0203, 0.0864, 250.0000, 141.3061, 210.0000], CO2=-1.6803 g, E-factor=18.92 kg/mg, LP=419.37 ug
+[13-Jul-2026 03:13:55] Q=0.2560, r=[19.9487, 0.0266, 0.0212, 250.0000, 249.8448, 56.7855], CO2=-1.5229 g, E-factor=18.81 kg/mg, LP=425.21 ug
+
+========================================================================
+[13-Jul-2026 03:14:27] <strong>TSEMO MASTER ITERATION 19 / 50 COMPLETE</strong>
+[13-Jul-2026 03:14:27] Estimated Time Left (ETA): 8h 54m
+[13-Jul-2026 03:14:27] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 03:14:27] Current Hypervolume Coverage: 67.76%
+========================================================================
+
+[13-Jul-2026 03:14:27] Q=0.2133, r=[0.0216, 0.0040, 176.3596, 0.0162, 0.0050, 210.0000], CO2=-2.0229 g, E-factor=18.83 kg/mg, LP=208.89 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        19      39.45       11.96 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 03:25:41] Q=8.3236, r=[0.0256, 14.5343, 0.0073, 85.3776, 0.0624, 123.3852], CO2=-1.7082 g, E-factor=18.80 kg/mg, LP=136.79 ug
+[13-Jul-2026 03:25:58] Q=23.5387, r=[0.3597, 0.0073, 0.0073, 79.9646, 0.8342, 130.3843], CO2=-2.2634 g, E-factor=18.91 kg/mg, LP=79.20 ug
+
+========================================================================
+[13-Jul-2026 03:49:07] <strong>TSEMO MASTER ITERATION 20 / 50 COMPLETE</strong>
+[13-Jul-2026 03:49:07] Estimated Time Left (ETA): 9h 3m
+[13-Jul-2026 03:49:07] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 03:49:07] Current Hypervolume Coverage: 70.09%
+========================================================================
+
+[13-Jul-2026 03:49:07] Q=26.0441, r=[0.0241, 3.8631, 0.0051, 199.0276, 0.0295, 106.2082], CO2=84.1109 g, E-factor=16.47 kg/mg, LP=2591.29 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        20      14.19       34.67 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 04:02:09] Q=123.8432, r=[300.0000, 3.3985, 0.0101, 0.0040, 52.6879, 54.3275], CO2=0.1287 g, E-factor=18.80 kg/mg, LP=60.24 ug
+[13-Jul-2026 04:03:15] Q=55.6443, r=[20.5584, 0.0040, 0.0455, 0.0040, 385.0000, 188.9989], CO2=-2.2560 g, E-factor=18.92 kg/mg, LP=97.59 ug
+
+========================================================================
+[13-Jul-2026 04:04:17] <strong>TSEMO MASTER ITERATION 21 / 50 COMPLETE</strong>
+[13-Jul-2026 04:04:17] Estimated Time Left (ETA): 8h 41m
+[13-Jul-2026 04:04:17] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 04:04:17] Current Hypervolume Coverage: 70.09%
+========================================================================
+
+[13-Jul-2026 04:04:16] Q=218.1575, r=[0.3765, 0.0040, 0.3477, 0.0040, 385.0000, 184.1412], CO2=-1.3355 g, E-factor=18.97 kg/mg, LP=159.30 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        21      56.76       15.16 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 04:18:40] Q=64.3494, r=[22.4471, 19.8782, 0.0077, 0.0040, 385.0000, 0.0343], CO2=7.9859 g, E-factor=18.95 kg/mg, LP=71.37 ug
+[13-Jul-2026 04:18:46] Q=130.3622, r=[1.8316, 3.7538, 0.0057, 21.4131, 0.0235, 115.6375], CO2=-0.5264 g, E-factor=18.72 kg/mg, LP=62.11 ug
+
+========================================================================
+[13-Jul-2026 04:18:51] <strong>TSEMO MASTER ITERATION 22 / 50 COMPLETE</strong>
+[13-Jul-2026 04:18:51] Estimated Time Left (ETA): 8h 19m
+[13-Jul-2026 04:18:51] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 04:18:51] Current Hypervolume Coverage: 70.09%
+========================================================================
+
+[13-Jul-2026 04:18:51] Q=220.0000, r=[0.0136, 18.8330, 74.5186, 0.0040, 0.0052, 0.0062], CO2=5.1231 g, E-factor=19.00 kg/mg, LP=35.34 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        22      28.93       14.58 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 04:30:02] Q=54.0463, r=[0.8225, 2.9869, 0.3637, 250.0000, 0.7098, 42.7909], CO2=-0.5950 g, E-factor=18.80 kg/mg, LP=148.53 ug
+[13-Jul-2026 04:31:08] Q=146.0743, r=[1.1473, 0.0040, 112.9718, 249.6852, 0.0050, 209.9590], CO2=0.4190 g, E-factor=18.63 kg/mg, LP=93.45 ug
+
+========================================================================
+[13-Jul-2026 04:31:16] <strong>TSEMO MASTER ITERATION 23 / 50 COMPLETE</strong>
+[13-Jul-2026 04:31:16] Estimated Time Left (ETA): 7h 55m
+[13-Jul-2026 04:31:16] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 04:31:16] Current Hypervolume Coverage: 70.09%
+========================================================================
+
+[13-Jul-2026 04:31:16] Q=47.2459, r=[0.9500, 0.0076, 113.6474, 249.9939, 0.0050, 210.0000], CO2=-0.2795 g, E-factor=18.62 kg/mg, LP=111.04 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        23      98.59       12.41 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 04:43:04] Q=5.8344, r=[0.0630, 0.0091, 11.6978, 248.8339, 0.0273, 34.4384], CO2=-0.9453 g, E-factor=18.70 kg/mg, LP=156.57 ug
+[13-Jul-2026 04:43:37] Q=8.2139, r=[0.1157, 0.0040, 300.0000, 250.0000, 0.0050, 43.8735], CO2=-0.2818 g, E-factor=18.58 kg/mg, LP=133.53 ug
+
+========================================================================
+[13-Jul-2026 05:07:15] <strong>TSEMO MASTER ITERATION 24 / 50 COMPLETE</strong>
+[13-Jul-2026 05:07:15] Estimated Time Left (ETA): 7h 57m
+[13-Jul-2026 05:07:15] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 05:07:15] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 05:07:15] Q=11.4522, r=[0.0040, 370.0000, 300.0000, 250.0000, 385.0000, 210.0000], CO2=97.6380 g, E-factor=16.12 kg/mg, LP=2987.10 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        24      54.63       35.98 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 05:17:10] Q=9.4373, r=[2.4380, 370.0000, 23.2718, 30.8425, 385.0000, 210.0000], CO2=-0.7747 g, E-factor=18.86 kg/mg, LP=440.24 ug
+[13-Jul-2026 05:17:32] Q=0.4043, r=[0.3310, 0.2640, 1.1304, 203.5559, 324.5189, 210.0000], CO2=-1.1312 g, E-factor=18.82 kg/mg, LP=433.40 ug
+
+========================================================================
+[13-Jul-2026 05:18:16] <strong>TSEMO MASTER ITERATION 25 / 50 COMPLETE</strong>
+[13-Jul-2026 05:18:16] Estimated Time Left (ETA): 7h 31m
+[13-Jul-2026 05:18:16] Master MATLAB RAM Usage: 4.51 GB
+[13-Jul-2026 05:18:16] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 05:18:16] Q=0.1678, r=[0.0045, 0.1124, 61.3040, 250.0000, 385.0000, 210.0000], CO2=-1.2944 g, E-factor=18.82 kg/mg, LP=430.00 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        25      64.12       11.01 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 05:30:01] Q=0.4671, r=[0.0276, 225.5964, 0.0050, 250.0000, 42.1103, 202.8848], CO2=-0.2478 g, E-factor=18.54 kg/mg, LP=293.00 ug
+[13-Jul-2026 05:31:00] Q=0.3016, r=[0.6448, 34.1617, 0.0050, 250.0000, 0.0608, 3.0517], CO2=-0.4699 g, E-factor=18.76 kg/mg, LP=322.69 ug
+
+========================================================================
+[13-Jul-2026 05:31:21] <strong>TSEMO MASTER ITERATION 26 / 50 COMPLETE</strong>
+[13-Jul-2026 05:31:21] Estimated Time Left (ETA): 7h 8m
+[13-Jul-2026 05:31:21] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 05:31:21] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 05:31:21] Q=0.9862, r=[0.6862, 11.2555, 0.0050, 250.0000, 0.2762, 2.0616], CO2=2.7984 g, E-factor=18.69 kg/mg, LP=265.92 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        26      10.43       13.08 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 05:44:02] Q=0.1445, r=[300.0000, 15.3600, 0.4073, 248.1113, 0.0050, 210.0000], CO2=-0.3586 g, E-factor=18.58 kg/mg, LP=342.08 ug
+[13-Jul-2026 05:44:09] Q=0.3634, r=[294.9874, 30.5737, 0.0531, 250.0000, 0.0050, 210.0000], CO2=-1.1442 g, E-factor=18.71 kg/mg, LP=263.27 ug
+
+========================================================================
+[13-Jul-2026 05:44:55] <strong>TSEMO MASTER ITERATION 27 / 50 COMPLETE</strong>
+[13-Jul-2026 05:44:55] Estimated Time Left (ETA): 6h 47m
+[13-Jul-2026 05:44:55] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 05:44:55] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 05:44:55] Q=7.2401, r=[300.0000, 65.1032, 1.0356, 250.0000, 0.0050, 15.2268], CO2=2.9021 g, E-factor=18.64 kg/mg, LP=166.11 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        27       49.7       13.57 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 05:56:57] Q=0.1000, r=[0.0152, 0.2341, 0.0050, 105.9451, 0.0050, 0.3169], CO2=-0.8224 g, E-factor=18.83 kg/mg, LP=316.43 ug
+[13-Jul-2026 05:57:40] Q=2.6975, r=[0.0120, 1.8972, 0.0120, 248.3579, 0.0050, 0.4014], CO2=3.8382 g, E-factor=18.72 kg/mg, LP=129.68 ug
+
+========================================================================
+[13-Jul-2026 05:59:19] <strong>TSEMO MASTER ITERATION 28 / 50 COMPLETE</strong>
+[13-Jul-2026 05:59:19] Estimated Time Left (ETA): 6h 27m
+[13-Jul-2026 05:59:19] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 05:59:19] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 05:59:18] Q=98.1810, r=[0.1294, 0.5028, 0.0069, 250.0000, 0.0050, 42.7239], CO2=0.8095 g, E-factor=18.93 kg/mg, LP=87.09 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        28      54.93       14.39 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 06:10:40] Q=3.7459, r=[0.0322, 128.5377, 0.0106, 250.0000, 385.0000, 22.8303], CO2=-0.2822 g, E-factor=18.78 kg/mg, LP=187.19 ug
+[13-Jul-2026 06:12:12] Q=5.8485, r=[0.0123, 320.8259, 0.0294, 249.7415, 385.0000, 5.6743], CO2=5.5473 g, E-factor=18.70 kg/mg, LP=307.37 ug
+
+========================================================================
+[13-Jul-2026 06:18:23] <strong>TSEMO MASTER ITERATION 29 / 50 COMPLETE</strong>
+[13-Jul-2026 06:18:23] Estimated Time Left (ETA): 6h 10m
+[13-Jul-2026 06:18:23] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 06:18:23] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 06:18:23] Q=220.0000, r=[0.2791, 1.9573, 0.0327, 83.5252, 0.0055, 0.2395], CO2=11.5155 g, E-factor=18.80 kg/mg, LP=64.26 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        29      74.96       19.08 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 06:29:36] Q=6.9146, r=[0.0134, 370.0000, 0.0055, 243.6132, 81.3465, 210.0000], CO2=-0.5476 g, E-factor=18.67 kg/mg, LP=169.87 ug
+[13-Jul-2026 06:30:13] Q=0.8060, r=[2.9386, 0.1798, 0.0050, 210.4781, 385.0000, 12.3207], CO2=-0.0893 g, E-factor=18.67 kg/mg, LP=235.17 ug
+
+========================================================================
+[13-Jul-2026 06:30:17] <strong>TSEMO MASTER ITERATION 30 / 50 COMPLETE</strong>
+[13-Jul-2026 06:30:17] Estimated Time Left (ETA): 5h 49m
+[13-Jul-2026 06:30:17] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 06:30:17] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 06:30:17] Q=4.4280, r=[14.5081, 0.1060, 0.0052, 150.3332, 385.0000, 11.1994], CO2=0.3989 g, E-factor=18.80 kg/mg, LP=174.15 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        30      53.12       11.90 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 06:41:12] Q=6.8686, r=[0.8159, 0.0948, 0.0078, 60.1683, 201.3270, 210.0000], CO2=-1.5213 g, E-factor=18.77 kg/mg, LP=161.59 ug
+[13-Jul-2026 06:43:22] Q=220.0000, r=[1.0697, 13.3725, 0.0050, 250.0000, 0.0050, 210.0000], CO2=-0.0034 g, E-factor=18.69 kg/mg, LP=63.77 ug
+
+========================================================================
+[13-Jul-2026 06:43:44] <strong>TSEMO MASTER ITERATION 31 / 50 COMPLETE</strong>
+[13-Jul-2026 06:43:44] Estimated Time Left (ETA): 5h 29m
+[13-Jul-2026 06:43:44] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 06:43:44] Current Hypervolume Coverage: 70.51%
+========================================================================
+
+[13-Jul-2026 06:43:44] Q=220.0000, r=[3.9769, 370.0000, 0.0050, 229.3339, 0.0079, 210.0000], CO2=1.0729 g, E-factor=18.66 kg/mg, LP=100.82 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        31      38.85       13.45 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 06:58:15] Q=8.9898, r=[0.0158, 227.2336, 300.0000, 0.0041, 75.8872, 10.2508], CO2=8.0038 g, E-factor=18.50 kg/mg, LP=216.01 ug
+[13-Jul-2026 06:59:42] Q=220.0000, r=[11.0347, 162.5886, 300.0000, 0.0040, 330.7591, 9.6437], CO2=11.3227 g, E-factor=18.69 kg/mg, LP=102.07 ug
+
+========================================================================
+[13-Jul-2026 07:00:56] <strong>TSEMO MASTER ITERATION 32 / 50 COMPLETE</strong>
+[13-Jul-2026 07:00:56] Estimated Time Left (ETA): 5h 11m
+[13-Jul-2026 07:00:56] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 07:00:56] Current Hypervolume Coverage: 70.61%
+========================================================================
+
+[13-Jul-2026 07:00:55] Q=161.9988, r=[0.8215, 4.3915, 300.0000, 0.0040, 136.9080, 7.9611], CO2=12.7907 g, E-factor=18.73 kg/mg, LP=115.41 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        32      92.28       17.19 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 07:12:09] Q=1.1061, r=[48.2563, 57.8123, 189.8082, 0.0057, 0.0050, 11.0006], CO2=-0.6894 g, E-factor=18.69 kg/mg, LP=164.08 ug
+[13-Jul-2026 07:12:14] Q=0.8541, r=[124.0763, 66.6297, 127.3204, 0.0040, 0.0051, 3.6467], CO2=0.0375 g, E-factor=18.68 kg/mg, LP=173.01 ug
+
+========================================================================
+[13-Jul-2026 07:14:00] <strong>TSEMO MASTER ITERATION 33 / 50 COMPLETE</strong>
+[13-Jul-2026 07:14:00] Estimated Time Left (ETA): 4h 52m
+[13-Jul-2026 07:14:00] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 07:14:00] Current Hypervolume Coverage: 70.61%
+========================================================================
+
+[13-Jul-2026 07:14:00] Q=1.9594, r=[50.6388, 76.7309, 284.8794, 0.1185, 0.0058, 1.5879], CO2=2.6339 g, E-factor=18.73 kg/mg, LP=181.83 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        33      52.88       13.07 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 07:25:05] Q=4.7485, r=[0.0184, 40.4600, 0.0052, 0.0110, 385.0000, 210.0000], CO2=-1.7092 g, E-factor=18.76 kg/mg, LP=137.81 ug
+[13-Jul-2026 07:25:05] Q=5.4979, r=[0.0192, 250.2159, 0.0060, 0.0178, 385.0000, 210.0000], CO2=-1.7452 g, E-factor=18.78 kg/mg, LP=139.09 ug
+
+========================================================================
+[13-Jul-2026 07:25:27] <strong>TSEMO MASTER ITERATION 34 / 50 COMPLETE</strong>
+[13-Jul-2026 07:25:27] Estimated Time Left (ETA): 4h 32m
+[13-Jul-2026 07:25:27] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 07:25:27] Current Hypervolume Coverage: 70.61%
+========================================================================
+
+[13-Jul-2026 07:25:27] Q=0.6174, r=[0.0040, 370.0000, 0.0214, 0.0901, 385.0000, 210.0000], CO2=-1.8708 g, E-factor=18.84 kg/mg, LP=302.29 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        34      46.34       11.46 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 07:37:47] Q=1.7513, r=[0.0108, 9.9566, 300.0000, 0.0040, 0.0050, 0.1641], CO2=2.9971 g, E-factor=18.77 kg/mg, LP=108.59 ug
+[13-Jul-2026 07:37:55] Q=5.2106, r=[0.0081, 11.6227, 300.0000, 250.0000, 0.0053, 69.8875], CO2=1.8244 g, E-factor=18.44 kg/mg, LP=304.87 ug
+
+========================================================================
+[13-Jul-2026 07:38:12] <strong>TSEMO MASTER ITERATION 35 / 50 COMPLETE</strong>
+[13-Jul-2026 07:38:12] Estimated Time Left (ETA): 4h 13m
+[13-Jul-2026 07:38:12] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 07:38:12] Current Hypervolume Coverage: 70.85%
+========================================================================
+
+[13-Jul-2026 07:38:12] Q=1.6682, r=[0.0075, 7.9219, 300.0000, 0.0413, 0.0072, 0.7596], CO2=1.5651 g, E-factor=18.73 kg/mg, LP=162.82 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        35       48.1       12.74 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 07:50:17] Q=5.9786, r=[0.4092, 0.0080, 295.8407, 0.0096, 0.5665, 161.9880], CO2=-1.6987 g, E-factor=18.76 kg/mg, LP=134.48 ug
+[13-Jul-2026 07:51:22] Q=1.0506, r=[0.0040, 370.0000, 299.4032, 0.0742, 0.0050, 0.0605], CO2=5.0113 g, E-factor=19.07 kg/mg, LP=149.17 ug
+
+========================================================================
+[13-Jul-2026 07:51:31] <strong>TSEMO MASTER ITERATION 36 / 50 COMPLETE</strong>
+[13-Jul-2026 07:51:31] Estimated Time Left (ETA): 3h 55m
+[13-Jul-2026 07:51:31] Master MATLAB RAM Usage: 4.52 GB
+[13-Jul-2026 07:51:31] Current Hypervolume Coverage: 70.85%
+========================================================================
+
+[13-Jul-2026 07:51:31] Q=1.9858, r=[0.0040, 370.0000, 300.0000, 250.0000, 0.1811, 58.2223], CO2=-0.9064 g, E-factor=18.75 kg/mg, LP=439.95 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        36      44.88       13.32 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 08:03:28] Q=1.9554, r=[1.5200, 0.0136, 300.0000, 1.6456, 0.0056, 210.0000], CO2=-1.3561 g, E-factor=18.70 kg/mg, LP=155.82 ug
+[13-Jul-2026 08:04:34] Q=0.3378, r=[210.2797, 0.0993, 300.0000, 6.2635, 0.0050, 47.2153], CO2=-0.5228 g, E-factor=18.61 kg/mg, LP=292.17 ug
+
+========================================================================
+[13-Jul-2026 08:08:30] <strong>TSEMO MASTER ITERATION 37 / 50 COMPLETE</strong>
+[13-Jul-2026 08:08:30] Estimated Time Left (ETA): 3h 38m
+[13-Jul-2026 08:08:30] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 08:08:30] Current Hypervolume Coverage: 70.85%
+========================================================================
+
+[13-Jul-2026 08:08:29] Q=220.0000, r=[300.0000, 11.7527, 48.7214, 0.0272, 0.0050, 0.2703], CO2=3.7109 g, E-factor=18.77 kg/mg, LP=33.54 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        37       45.6       16.98 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 08:21:23] Q=147.4133, r=[0.0113, 209.7549, 98.5946, 250.0000, 0.0371, 0.0078], CO2=1.4428 g, E-factor=19.35 kg/mg, LP=53.50 ug
+[13-Jul-2026 08:23:42] Q=87.0641, r=[0.4502, 2.8678, 20.1158, 0.0287, 0.0050, 36.9079], CO2=0.5532 g, E-factor=18.72 kg/mg, LP=58.29 ug
+
+========================================================================
+[13-Jul-2026 08:24:11] <strong>TSEMO MASTER ITERATION 38 / 50 COMPLETE</strong>
+[13-Jul-2026 08:24:11] Estimated Time Left (ETA): 3h 21m
+[13-Jul-2026 08:24:11] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 08:24:11] Current Hypervolume Coverage: 70.85%
+========================================================================
+
+[13-Jul-2026 08:24:11] Q=220.0000, r=[52.9336, 0.4976, 248.6844, 0.0063, 0.0059, 12.9990], CO2=0.5425 g, E-factor=18.74 kg/mg, LP=31.34 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        38      42.71       15.70 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 08:38:55] Q=71.7725, r=[300.0000, 0.7377, 0.0052, 250.0000, 0.0050, 2.4487], CO2=2.6968 g, E-factor=18.73 kg/mg, LP=46.71 ug
+[13-Jul-2026 08:39:09] Q=55.2358, r=[34.1072, 1.1996, 0.0050, 248.6238, 0.0096, 210.0000], CO2=-1.5213 g, E-factor=18.77 kg/mg, LP=66.86 ug
+
+========================================================================
+[13-Jul-2026 08:39:59] <strong>TSEMO MASTER ITERATION 39 / 50 COMPLETE</strong>
+[13-Jul-2026 08:39:59] Estimated Time Left (ETA): 3h 4m
+[13-Jul-2026 08:39:59] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 08:39:59] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 08:39:59] Q=53.7696, r=[4.2213, 2.4859, 0.0050, 235.2366, 0.0121, 0.6464], CO2=3.0177 g, E-factor=18.74 kg/mg, LP=58.74 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        39      33.96       15.82 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 08:52:41] Q=4.3608, r=[178.1875, 0.3357, 0.0058, 0.0361, 0.0050, 4.8471], CO2=-1.8681 g, E-factor=18.81 kg/mg, LP=57.73 ug
+[13-Jul-2026 08:54:44] Q=8.1501, r=[173.2304, 0.1016, 0.0139, 0.0109, 0.0050, 0.0667], CO2=-0.2518 g, E-factor=18.91 kg/mg, LP=50.47 ug
+
+========================================================================
+[13-Jul-2026 08:54:47] <strong>TSEMO MASTER ITERATION 40 / 50 COMPLETE</strong>
+[13-Jul-2026 08:54:47] Estimated Time Left (ETA): 2h 47m
+[13-Jul-2026 08:54:47] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 08:54:47] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 08:54:47] Q=220.0000, r=[9.8635, 2.0159, 0.3128, 123.3655, 0.0051, 11.4457], CO2=2.4436 g, E-factor=18.74 kg/mg, LP=39.30 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        40      56.68       14.80 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 09:05:35] Q=53.3722, r=[52.9488, 333.1789, 292.8992, 250.0000, 154.9223, 157.0032], CO2=0.0625 g, E-factor=19.03 kg/mg, LP=454.17 ug
+[13-Jul-2026 09:05:57] Q=134.9032, r=[0.5667, 293.0941, 300.0000, 250.0000, 375.9378, 210.0000], CO2=0.5283 g, E-factor=19.03 kg/mg, LP=439.33 ug
+
+========================================================================
+[13-Jul-2026 09:08:44] <strong>TSEMO MASTER ITERATION 41 / 50 COMPLETE</strong>
+[13-Jul-2026 09:08:44] Estimated Time Left (ETA): 2h 29m
+[13-Jul-2026 09:08:44] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 09:08:44] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 09:08:43] Q=52.1831, r=[62.8344, 370.0000, 118.7725, 235.3054, 0.0488, 2.3405], CO2=8.6624 g, E-factor=18.75 kg/mg, LP=130.94 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        41      60.77       13.94 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 09:20:16] Q=0.3002, r=[0.0040, 0.0116, 0.0050, 250.0000, 235.4962, 7.1860], CO2=-1.3858 g, E-factor=18.74 kg/mg, LP=281.24 ug
+[13-Jul-2026 09:20:17] Q=0.2831, r=[0.0040, 0.0084, 0.0050, 228.9577, 167.2412, 30.6854], CO2=-1.4728 g, E-factor=18.73 kg/mg, LP=277.27 ug
+
+========================================================================
+[13-Jul-2026 09:22:13] <strong>TSEMO MASTER ITERATION 42 / 50 COMPLETE</strong>
+[13-Jul-2026 09:22:13] Estimated Time Left (ETA): 2h 12m
+[13-Jul-2026 09:22:13] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 09:22:13] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 09:22:13] Q=22.8406, r=[300.0000, 7.2658, 0.5895, 0.0043, 0.0050, 0.0050], CO2=0.3804 g, E-factor=18.98 kg/mg, LP=38.60 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        42      67.28       13.49 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 09:34:00] Q=0.8234, r=[0.0058, 64.4710, 0.0050, 238.6655, 0.0050, 210.0000], CO2=-1.2045 g, E-factor=18.64 kg/mg, LP=170.69 ug
+[13-Jul-2026 09:34:14] Q=12.4677, r=[9.5312, 15.7072, 0.0207, 250.0000, 1.5824, 210.0000], CO2=-0.8472 g, E-factor=18.74 kg/mg, LP=172.58 ug
+
+========================================================================
+[13-Jul-2026 09:35:19] <strong>TSEMO MASTER ITERATION 43 / 50 COMPLETE</strong>
+[13-Jul-2026 09:35:19] Estimated Time Left (ETA): 1h 55m
+[13-Jul-2026 09:35:19] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 09:35:19] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 09:35:19] Q=7.9492, r=[0.0118, 1.9340, 0.0051, 250.0000, 0.0050, 210.0000], CO2=-1.4461 g, E-factor=18.80 kg/mg, LP=134.66 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        43      50.55       13.10 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 09:46:09] Q=0.6120, r=[5.0525, 0.0040, 300.0000, 24.7690, 385.0000, 210.0000], CO2=-0.4112 g, E-factor=18.59 kg/mg, LP=323.22 ug
+[13-Jul-2026 09:46:17] Q=3.9142, r=[0.0129, 0.2478, 300.0000, 250.0000, 385.0000, 210.0000], CO2=-1.5759 g, E-factor=18.85 kg/mg, LP=395.76 ug
+
+========================================================================
+[13-Jul-2026 09:48:58] <strong>TSEMO MASTER ITERATION 44 / 50 COMPLETE</strong>
+[13-Jul-2026 09:48:58] Estimated Time Left (ETA): 1h 38m
+[13-Jul-2026 09:48:58] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 09:48:58] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 09:48:58] Q=10.7714, r=[85.2166, 4.7010, 0.0105, 250.0000, 0.0066, 0.8736], CO2=2.9145 g, E-factor=18.71 kg/mg, LP=81.21 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        44      103.2       13.66 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 10:00:29] Q=1.0124, r=[0.0040, 0.0165, 6.6389, 0.1148, 25.8515, 204.2018], CO2=-1.9225 g, E-factor=18.86 kg/mg, LP=294.17 ug
+[13-Jul-2026 10:00:35] Q=0.9198, r=[16.4210, 0.0351, 0.0368, 0.1018, 39.0729, 209.2599], CO2=-2.0705 g, E-factor=18.87 kg/mg, LP=287.93 ug
+
+========================================================================
+[13-Jul-2026 10:05:23] <strong>TSEMO MASTER ITERATION 45 / 50 COMPLETE</strong>
+[13-Jul-2026 10:05:23] Estimated Time Left (ETA): 1h 22m
+[13-Jul-2026 10:05:23] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 10:05:23] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 10:05:23] Q=66.6675, r=[0.1261, 0.0160, 0.0050, 250.0000, 35.5866, 135.7416], CO2=0.6943 g, E-factor=18.75 kg/mg, LP=356.12 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        45      44.64       16.41 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 10:16:16] Q=0.2766, r=[0.0069, 370.0000, 300.0000, 250.0000, 0.0905, 0.0050], CO2=1.4073 g, E-factor=19.63 kg/mg, LP=124.22 ug
+[13-Jul-2026 10:16:18] Q=0.1630, r=[0.0463, 0.0040, 300.0000, 179.3216, 0.0165, 0.0265], CO2=-0.4055 g, E-factor=19.33 kg/mg, LP=148.31 ug
+
+========================================================================
+[13-Jul-2026 10:17:00] <strong>TSEMO MASTER ITERATION 46 / 50 COMPLETE</strong>
+[13-Jul-2026 10:17:00] Estimated Time Left (ETA): 1h 5m
+[13-Jul-2026 10:17:00] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 10:17:00] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 10:17:00] Q=0.2852, r=[0.0374, 0.0040, 300.0000, 0.0462, 385.0000, 2.9233], CO2=-0.9992 g, E-factor=18.83 kg/mg, LP=315.38 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        46      81.45       11.63 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 10:27:48] Q=0.1000, r=[4.7638, 0.4618, 1.0794, 8.7139, 0.0050, 0.0050], CO2=0.5755 g, E-factor=19.51 kg/mg, LP=120.27 ug
+[13-Jul-2026 10:28:14] Q=0.1065, r=[0.0040, 0.0447, 231.1621, 250.0000, 12.7380, 19.2525], CO2=-1.5511 g, E-factor=18.89 kg/mg, LP=422.83 ug
+
+========================================================================
+[13-Jul-2026 10:28:58] <strong>TSEMO MASTER ITERATION 47 / 50 COMPLETE</strong>
+[13-Jul-2026 10:28:58] Estimated Time Left (ETA): 0h 48m
+[13-Jul-2026 10:28:58] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 10:28:58] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 10:28:58] Q=0.1000, r=[5.1929, 0.0477, 0.0096, 0.3003, 146.2877, 5.3018], CO2=-0.9680 g, E-factor=18.76 kg/mg, LP=438.50 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        47      58.45       11.96 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 10:40:54] Q=0.3916, r=[15.3358, 2.4075, 190.8652, 0.0063, 0.0101, 0.2364], CO2=0.2789 g, E-factor=18.87 kg/mg, LP=213.53 ug
+[13-Jul-2026 10:43:17] Q=42.6611, r=[7.6689, 370.0000, 0.0233, 0.0078, 0.0058, 0.0050], CO2=1.2442 g, E-factor=18.98 kg/mg, LP=38.86 ug
+
+========================================================================
+[13-Jul-2026 10:43:20] <strong>TSEMO MASTER ITERATION 48 / 50 COMPLETE</strong>
+[13-Jul-2026 10:43:20] Estimated Time Left (ETA): 0h 32m
+[13-Jul-2026 10:43:20] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 10:43:20] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 10:43:20] Q=220.0000, r=[3.0565, 104.6943, 287.5762, 0.0040, 385.0000, 123.0488], CO2=6.5380 g, E-factor=18.58 kg/mg, LP=153.10 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        48      45.47       14.37 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 10:55:25] Q=0.2056, r=[0.0905, 4.3956, 5.8367, 0.0040, 385.0000, 5.7793], CO2=0.2708 g, E-factor=18.56 kg/mg, LP=350.80 ug
+[13-Jul-2026 10:55:48] Q=13.8486, r=[5.2910, 170.6843, 0.0058, 0.0266, 379.6690, 0.0050], CO2=0.5803 g, E-factor=19.54 kg/mg, LP=128.41 ug
+
+========================================================================
+[13-Jul-2026 10:56:38] <strong>TSEMO MASTER ITERATION 49 / 50 COMPLETE</strong>
+[13-Jul-2026 10:56:38] Estimated Time Left (ETA): 0h 16m
+[13-Jul-2026 10:56:38] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 10:56:38] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 10:56:38] Q=45.9459, r=[4.2147, 370.0000, 0.0051, 0.5772, 0.0303, 210.0000], CO2=-2.0251 g, E-factor=18.83 kg/mg, LP=54.90 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        49      98.93       13.30 
+--------------------------------------------------
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[13-Jul-2026 11:07:56] Q=0.7608, r=[300.0000, 0.0044, 0.2401, 0.0074, 0.8141, 9.6215], CO2=-1.4234 g, E-factor=18.78 kg/mg, LP=186.53 ug
+[13-Jul-2026 11:08:30] Q=4.1892, r=[7.4263, 1.6099, 300.0000, 0.0123, 0.0051, 0.0050], CO2=-0.2203 g, E-factor=19.22 kg/mg, LP=68.29 ug
+
+========================================================================
+[13-Jul-2026 11:08:34] <strong>TSEMO MASTER ITERATION 50 / 50 COMPLETE</strong>
+[13-Jul-2026 11:08:34] Estimated Time Left (ETA): 0h 0m
+[13-Jul-2026 11:08:34] Master MATLAB RAM Usage: 4.53 GB
+[13-Jul-2026 11:08:34] Current Hypervolume Coverage: 70.86%
+========================================================================
+
+[13-Jul-2026 11:08:34] Q=7.5854, r=[0.0160, 369.7008, 0.0050, 250.0000, 0.0056, 15.4702], CO2=0.9406 g, E-factor=18.58 kg/mg, LP=141.93 ug
+
+--------------------------------------------------
+ Iteration     HypImp   Time(min) 
+        50      72.86       11.93 
+--------------------------------------------------
+
+[13-Jul-2026 11:08:51] <strong>TSEMO Optimization completed in 13.37 hours!</strong>
+[13-Jul-2026 11:08:51] <strong>Pareto Solutions saved to TSEMO_Direct_Pareto.xlsx</strong>

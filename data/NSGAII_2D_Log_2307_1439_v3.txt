@@ -1,0 +1,656 @@
+[23-Jul-2026 14:39:34] <strong>Logging started in: NSGA2_2D_Log_2307_1439.txt</strong>
+[23-Jul-2026 14:39:34] <strong>Initializing Parallel Pool for NSGA-II Workers...</strong>
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 3 workers.
+[23-Jul-2026 14:39:45] <strong>Loading historical dataset for Kennard-Stone Spatial Seeding...</strong>
+[23-Jul-2026 14:39:47] Resuming optimization: Loaded last 30 evaluated points from Excel.
+[23-Jul-2026 14:39:47] <strong>Configuring gamultiobj Algorithm Options...</strong>
+[23-Jul-2026 14:39:48] <strong>Pre-compiling Simulink model via warm-up simulation...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 14:54:21] Q=157.0656, r=[148.5291, 0.1309, 1.5799, 0.0053, 3.1200, 107.0993], CO2=-1.8123 g, E-factor=18.88 kg/mg, LP=89.47 ug
+[23-Jul-2026 14:54:21] <strong>Simulink model successfully pre-compiled!</strong>
+[23-Jul-2026 14:54:21] <strong>Launching Direct Simulation NSGA-II Optimization...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 15:07:05] Q=13.9952, r=[0.3914, 0.1077, 3.7741, 0.0798, 1.5032, 120.1990], CO2=-1.6065 g, E-factor=18.77 kg/mg, LP=144.86 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 15:27:17] Q=5.6647, r=[0.0064, 0.2715, 2.8514, 0.6526, 4.4660, 113.9939], CO2=63.2671 g, E-factor=16.10 kg/mg, LP=2126.95 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 15:30:41] Q=7.9554, r=[0.0069, 0.2111, 0.8737, 0.1959, 4.3907, 131.2100], CO2=80.8270 g, E-factor=16.04 kg/mg, LP=2577.97 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 15:32:59] Q=5.1616, r=[0.0064, 0.1768, 22.4544, 0.4348, 3.0633, 125.1053], CO2=39.3734 g, E-factor=16.35 kg/mg, LP=1502.28 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 15:38:35] Q=4.9962, r=[0.0190, 0.1618, 6.3555, 0.2028, 2.7743, 100.0924], CO2=-1.9673 g, E-factor=18.87 kg/mg, LP=285.58 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 15:42:41] Q=6.1501, r=[0.0109, 0.1975, 6.2200, 0.5064, 1.4073, 112.8102], CO2=-1.8334 g, E-factor=18.91 kg/mg, LP=345.04 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 15:54:31] Q=8.6913, r=[0.0133, 0.2112, 1.3778, 0.6462, 1.9490, 121.3495], CO2=-1.8340 g, E-factor=18.93 kg/mg, LP=331.95 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:04:55] Q=5.6668, r=[0.0063, 0.2285, 0.6699, 0.4737, 13.9268, 100.9682], CO2=65.2954 g, E-factor=16.10 kg/mg, LP=2178.01 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:09:09] Q=5.6128, r=[0.0064, 0.1790, 13.3513, 0.4052, 1.7829, 104.8035], CO2=59.5075 g, E-factor=16.14 kg/mg, LP=2027.54 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:19:29] Q=48.7609, r=[11.1598, 0.1339, 3.9097, 0.8666, 2.4005, 111.3629], CO2=-2.1161 g, E-factor=18.91 kg/mg, LP=109.90 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:20:42] Q=5.1776, r=[0.0064, 0.8973, 8.7711, 0.1872, 4.1687, 84.2262], CO2=41.5084 g, E-factor=16.41 kg/mg, LP=1550.07 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:31:11] Q=64.8319, r=[0.8522, 0.1142, 7.4540, 0.0187, 0.7099, 99.7680], CO2=-2.1268 g, E-factor=18.88 kg/mg, LP=49.61 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:36:29] Q=5.6672, r=[0.0064, 0.2504, 2.1106, 0.5168, 4.7864, 33.1955], CO2=62.7846 g, E-factor=16.48 kg/mg, LP=2065.65 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:40:59] Q=5.0952, r=[0.0065, 0.2602, 11.2425, 0.3343, 0.3267, 108.6234], CO2=15.3691 g, E-factor=17.11 kg/mg, LP=867.47 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 16:42:50] Q=47.5341, r=[0.4721, 0.1580, 16.0624, 0.0091, 0.7698, 141.7139], CO2=-2.1376 g, E-factor=18.87 kg/mg, LP=51.38 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:08:49] Q=5.9047, r=[0.0065, 0.4939, 15.3126, 0.5871, 0.7858, 97.8454], CO2=66.3707 g, E-factor=16.11 kg/mg, LP=2203.68 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:08:54] Q=5.2361, r=[0.0064, 0.3039, 12.5109, 0.1666, 2.0630, 87.0950], CO2=40.8536 g, E-factor=16.39 kg/mg, LP=1534.89 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:11:37] Q=5.5494, r=[0.0064, 1.1102, 8.1391, 0.2013, 2.4131, 107.4532], CO2=59.9882 g, E-factor=16.14 kg/mg, LP=2039.87 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:20:09] Q=16.6860, r=[0.3818, 0.1092, 8.6487, 0.2027, 3.0273, 43.7209], CO2=-1.2114 g, E-factor=18.80 kg/mg, LP=183.60 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:21:33] Q=39.5122, r=[100.9781, 0.1190, 5.1645, 0.0248, 3.0948, 109.6233], CO2=-1.5817 g, E-factor=18.84 kg/mg, LP=92.20 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:32:22] Q=6.0480, r=[0.2038, 0.6119, 8.4962, 0.0215, 0.7473, 105.0288], CO2=-1.0141 g, E-factor=18.69 kg/mg, LP=163.70 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:37:44] Q=5.2035, r=[0.0064, 0.1094, 19.5858, 0.2492, 4.2734, 103.5132], CO2=40.1145 g, E-factor=16.37 kg/mg, LP=1519.03 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:52:17] Q=4.9440, r=[0.0063, 0.1486, 11.3543, 0.3435, 4.7690, 25.5364], CO2=17.9968 g, E-factor=17.54 kg/mg, LP=906.71 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 17:54:34] Q=6.1368, r=[0.0065, 0.4363, 30.5023, 1.0337, 0.5672, 128.1618], CO2=71.0945 g, E-factor=16.03 kg/mg, LP=2333.99 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 18:03:44] Q=0.6081, r=[0.0065, 0.2641, 14.4790, 8.0177, 0.7034, 121.4489], CO2=-1.4507 g, E-factor=18.83 kg/mg, LP=426.43 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 18:13:11] Q=11.9715, r=[0.0114, 0.5745, 7.3963, 0.1120, 2.0811, 104.6306], CO2=80.9802 g, E-factor=16.21 kg/mg, LP=2555.01 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 18:17:29] Q=5.1246, r=[0.0065, 0.1922, 23.9414, 0.6304, 0.2323, 165.3169], CO2=24.9795 g, E-factor=16.64 kg/mg, LP=1125.90 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 18:20:42] Q=4.9794, r=[0.0063, 0.1695, 73.7294, 0.1779, 1.6710, 9.5821], CO2=9.3998 g, E-factor=18.63 kg/mg, LP=601.78 ug
+[23-Jul-2026 18:29:41] Q=4.9794, r=[0.0063, 0.1695, 7.3729, 1.7792, 1.6710, 9.5821], CO2=9.9867 g, E-factor=18.72 kg/mg, LP=676.35 ug
+[23-Jul-2026 18:48:11] Q=6.0807, r=[0.0065, 0.2641, 1.4479, 0.8018, 0.7034, 121.4489], CO2=67.6806 g, E-factor=16.06 kg/mg, LP=2243.95 ug
+
+========================================================================
+[23-Jul-2026 18:48:11] <strong>NSGA-II GENERATION 1 / 5 COMPLETE</strong>
+[23-Jul-2026 18:48:11] Estimated Time Left (ETA): 19h 29m
+[23-Jul-2026 18:48:11] Master MATLAB RAM Usage: 7.56 GB
+[23-Jul-2026 18:48:11] Current Hypervolume Coverage: 99.03%
+========================================================================
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 18:59:19] Q=30.2718, r=[1.7748, 0.1237, 5.6154, 0.4305, 2.8329, 99.4523], CO2=-1.8012 g, E-factor=18.86 kg/mg, LP=144.77 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 18:59:53] Q=117.4998, r=[7.2065, 0.1186, 1.8953, 0.1593, 1.3011, 108.1297], CO2=-1.9571 g, E-factor=18.82 kg/mg, LP=64.48 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:00:03] Q=15.2507, r=[0.0872, 0.1315, 11.9877, 0.0596, 0.7298, 98.2709], CO2=-1.5767 g, E-factor=18.75 kg/mg, LP=119.37 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:26:19] Q=5.2283, r=[0.0064, 0.3767, 11.0835, 0.2994, 1.4520, 157.0693], CO2=42.2827 g, E-factor=16.27 kg/mg, LP=1582.51 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:27:56] Q=5.2719, r=[0.0064, 0.6202, 20.0655, 0.2953, 2.1440, 111.7221], CO2=47.7594 g, E-factor=16.25 kg/mg, LP=1720.76 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:32:04] Q=5.7669, r=[0.0064, 0.1891, 11.2690, 0.5620, 0.8833, 97.3417], CO2=63.5525 g, E-factor=16.12 kg/mg, LP=2131.12 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:37:12] Q=10.5505, r=[0.1155, 0.1150, 1.0051, 0.1820, 2.4776, 173.8803], CO2=-1.9021 g, E-factor=18.81 kg/mg, LP=173.00 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:47:40] Q=4.9440, r=[0.0063, 0.1486, 11.3543, 0.3435, 4.7690, 25.5364], CO2=17.9968 g, E-factor=17.54 kg/mg, LP=906.71 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:48:20] Q=15.9910, r=[7.3375, 0.1956, 3.4941, 0.6015, 2.6176, 118.8670], CO2=-1.9938 g, E-factor=18.89 kg/mg, LP=221.45 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:48:44] Q=5.0179, r=[0.0064, 0.1916, 23.4236, 0.4754, 0.4881, 30.9062], CO2=6.2952 g, E-factor=18.19 kg/mg, LP=557.37 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:57:55] Q=6.0315, r=[0.0098, 0.2479, 2.9428, 0.5669, 0.3877, 119.9352], CO2=-1.9338 g, E-factor=18.90 kg/mg, LP=316.78 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:58:52] Q=5.8168, r=[0.0122, 0.1537, 1.4406, 0.6463, 2.1632, 113.8354], CO2=-2.0598 g, E-factor=18.94 kg/mg, LP=297.17 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 19:59:18] Q=20.8085, r=[0.6471, 0.1382, 5.3520, 0.6814, 3.2997, 25.9974], CO2=-1.4434 g, E-factor=18.92 kg/mg, LP=167.75 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:06:41] Q=4.9700, r=[0.0064, 0.2955, 14.1742, 0.3579, 1.1534, 33.1162], CO2=9.5167 g, E-factor=17.91 kg/mg, LP=688.69 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:11:06] Q=27.5192, r=[0.7468, 0.1518, 7.4159, 0.0219, 1.4488, 98.9229], CO2=-1.6982 g, E-factor=18.82 kg/mg, LP=84.59 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:25:39] Q=6.1240, r=[0.0080, 0.5909, 12.4103, 0.4748, 0.6616, 115.8475], CO2=10.5049 g, E-factor=17.47 kg/mg, LP=736.62 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:34:45] Q=10.5321, r=[0.0101, 0.5252, 11.3995, 0.1490, 0.8387, 104.2370], CO2=79.0160 g, E-factor=16.17 kg/mg, LP=2512.01 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:46:58] Q=5.8582, r=[0.0181, 0.3285, 8.5061, 0.0552, 1.3060, 104.4300], CO2=-1.1025 g, E-factor=18.69 kg/mg, LP=226.18 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:50:42] Q=30.5802, r=[0.0215, 0.1737, 13.4894, 0.3005, 2.4186, 113.7680], CO2=98.0174 g, E-factor=16.57 kg/mg, LP=2916.07 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:52:00] Q=5.2107, r=[0.0064, 0.1097, 16.1221, 0.1988, 4.5574, 85.9069], CO2=39.6125 g, E-factor=16.42 kg/mg, LP=1502.23 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 20:58:58] Q=5.3965, r=[0.2331, 0.3035, 48.8544, 0.0338, 4.3960, 51.2762], CO2=-0.7492 g, E-factor=18.70 kg/mg, LP=206.59 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 21:10:27] Q=6.0480, r=[0.2038, 0.6119, 8.4962, 0.0215, 0.0747, 105.0288], CO2=-1.3921 g, E-factor=18.72 kg/mg, LP=158.54 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 21:20:54] Q=5.3714, r=[0.0064, 0.1657, 13.2210, 0.4107, 3.4484, 47.3867], CO2=51.5270 g, E-factor=16.43 kg/mg, LP=1794.94 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 21:21:10] Q=5.9141, r=[0.0068, 0.1962, 21.1702, 0.4379, 1.0145, 134.2471], CO2=58.1315 g, E-factor=16.11 kg/mg, LP=1996.78 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 21:32:23] Q=5.8425, r=[0.0353, 0.3197, 8.8510, 0.2767, 0.5271, 105.2287], CO2=-2.0484 g, E-factor=18.87 kg/mg, LP=259.46 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 21:48:14] Q=79.5543, r=[0.0691, 2.1106, 0.8737, 1.9594, 4.3907, 131.2100], CO2=90.1266 g, E-factor=17.01 kg/mg, LP=2652.15 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 21:48:19] Q=5.2179, r=[0.0063, 0.1195, 21.2505, 0.1840, 4.2339, 57.0355], CO2=44.1479 g, E-factor=16.45 kg/mg, LP=1611.00 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 21:49:47] Q=4.9794, r=[0.0063, 1.6948, 7.3729, 1.7792, 16.7099, 9.5821], CO2=17.9203 g, E-factor=18.35 kg/mg, LP=864.11 ug
+[23-Jul-2026 22:09:11] Q=5.1246, r=[0.0065, 0.1922, 239.4143, 0.6304, 0.0232, 165.3169], CO2=21.6645 g, E-factor=16.75 kg/mg, LP=1038.32 ug
+[23-Jul-2026 22:15:36] Q=5.3175, r=[0.0064, 0.1190, 13.0104, 0.1932, 51.3627, 82.2103], CO2=51.5728 g, E-factor=16.26 kg/mg, LP=1814.99 ug
+
+========================================================================
+[23-Jul-2026 22:15:36] <strong>NSGA-II GENERATION 2 / 5 COMPLETE</strong>
+[23-Jul-2026 22:15:36] Estimated Time Left (ETA): 14h 42m
+[23-Jul-2026 22:15:36] Master MATLAB RAM Usage: 7.79 GB
+[23-Jul-2026 22:15:36] Current Hypervolume Coverage: 99.05%
+========================================================================
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 22:25:55] Q=12.9504, r=[0.0945, 0.4023, 15.9027, 1.0193, 1.1596, 44.8648], CO2=-2.0479 g, E-factor=18.92 kg/mg, LP=250.24 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 22:28:13] Q=29.5889, r=[2.8796, 0.1240, 15.5481, 0.0262, 1.6358, 42.7478], CO2=-1.1371 g, E-factor=18.81 kg/mg, LP=91.84 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 22:40:56] Q=15.6869, r=[0.0245, 0.0994, 11.0990, 0.1266, 14.0838, 93.9580], CO2=0.2744 g, E-factor=18.73 kg/mg, LP=249.97 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 22:44:40] Q=5.5153, r=[0.0065, 0.2322, 26.6243, 0.9935, 0.3088, 153.7735], CO2=52.8656 g, E-factor=16.13 kg/mg, LP=1862.09 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 22:51:11] Q=5.1403, r=[0.0064, 0.1811, 110.6189, 0.5380, 1.1555, 163.4021], CO2=35.5866 g, E-factor=16.38 kg/mg, LP=1406.23 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:02:41] Q=5.8547, r=[0.1003, 0.2440, 2.4754, 0.0399, 0.7617, 105.2915], CO2=-1.3691 g, E-factor=18.72 kg/mg, LP=171.90 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:10:33] Q=5.5719, r=[0.0069, 0.1940, 18.7290, 0.2824, 3.2333, 127.9045], CO2=39.5528 g, E-factor=16.35 kg/mg, LP=1506.50 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:13:58] Q=5.1399, r=[0.0138, 0.3244, 14.6130, 0.3601, 0.6057, 33.9384], CO2=-2.1187 g, E-factor=18.96 kg/mg, LP=268.15 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:14:34] Q=6.0930, r=[0.0064, 1.0588, 10.4537, 1.2034, 4.3627, 12.7858], CO2=76.1370 g, E-factor=17.01 kg/mg, LP=2319.81 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:28:38] Q=5.3962, r=[0.0078, 0.2826, 6.5582, 0.1814, 2.1621, 91.4018], CO2=-0.8089 g, E-factor=18.84 kg/mg, LP=391.26 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:33:39] Q=5.1447, r=[0.0065, 0.7082, 10.5726, 0.2259, 0.5062, 101.6303], CO2=26.2605 g, E-factor=16.69 kg/mg, LP=1153.57 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:42:26] Q=5.4310, r=[0.0064, 0.1768, 8.3365, 0.1844, 1.6877, 102.1913], CO2=50.2641 g, E-factor=16.23 kg/mg, LP=1785.50 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:44:57] Q=31.9931, r=[0.5771, 0.2767, 9.3196, 0.2065, 2.0098, 101.8706], CO2=-1.6003 g, E-factor=18.79 kg/mg, LP=128.56 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[23-Jul-2026 23:56:23] Q=6.0373, r=[0.1057, 0.2533, 11.7313, 0.2696, 0.7786, 124.6604], CO2=-1.9976 g, E-factor=18.86 kg/mg, LP=266.65 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 00:01:00] Q=5.7757, r=[0.0065, 0.1925, 21.3441, 0.4365, 3.0012, 129.6671], CO2=64.8608 g, E-factor=16.06 kg/mg, LP=2172.25 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 00:14:52] Q=5.9072, r=[0.0065, 0.4617, 27.6249, 0.6818, 0.6102, 116.2295], CO2=66.4207 g, E-factor=16.07 kg/mg, LP=2210.40 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 00:26:41] Q=5.5154, r=[0.0064, 0.8659, 10.5153, 0.4343, 0.9343, 98.9207], CO2=56.8680 g, E-factor=16.18 kg/mg, LP=1956.72 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 00:29:32] Q=5.4301, r=[0.0064, 0.1897, 15.3136, 0.4092, 0.9651, 120.0534], CO2=49.3152 g, E-factor=16.21 kg/mg, LP=1764.05 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 00:50:15] Q=7.9550, r=[0.0068, 0.2009, 91.7742, 0.4305, 0.0366, 156.2594], CO2=81.1739 g, E-factor=15.99 kg/mg, LP=2595.74 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 00:57:06] Q=5.6505, r=[0.0065, 0.3022, 16.5549, 0.4116, 1.3669, 116.7474], CO2=58.4819 g, E-factor=16.13 kg/mg, LP=2003.13 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:05:07] Q=7.0440, r=[0.0068, 0.2872, 8.9951, 1.2959, 1.0750, 81.4189], CO2=80.7288 g, E-factor=16.14 kg/mg, LP=2560.59 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:17:00] Q=67.6279, r=[0.2255, 0.1671, 9.0591, 0.0154, 0.7279, 149.0224], CO2=-2.2614 g, E-factor=18.90 kg/mg, LP=50.00 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:22:46] Q=6.0391, r=[0.0065, 0.2916, 22.1470, 0.4738, 0.6695, 128.9532], CO2=67.1524 g, E-factor=16.05 kg/mg, LP=2232.18 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:26:50] Q=5.4893, r=[0.0064, 0.3090, 13.1283, 0.3826, 1.7836, 102.3953], CO2=55.2811 g, E-factor=16.18 kg/mg, LP=1916.29 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:34:23] Q=5.2361, r=[0.0203, 0.3039, 3.9563, 0.1666, 2.0630, 87.0950], CO2=-1.7246 g, E-factor=18.83 kg/mg, LP=286.19 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:37:29] Q=48.7609, r=[11.1598, 0.1339, 3.9097, 0.8666, 7.5910, 111.3629], CO2=-1.7742 g, E-factor=18.89 kg/mg, LP=133.23 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:41:22] Q=16.8490, r=[0.0202, 2.0261, 17.8240, 0.1567, 1.8103, 100.4698], CO2=32.1047 g, E-factor=16.91 kg/mg, LP=1278.85 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 01:45:39] Q=5.1246, r=[0.0204, 0.1922, 75.7094, 1.1209, 0.4130, 165.3169], CO2=-2.1900 g, E-factor=18.92 kg/mg, LP=270.16 ug
+[24-Jul-2026 01:50:00] Q=9.4749, r=[0.0202, 2.0261, 31.6961, 0.0495, 5.7247, 178.6634], CO2=-0.1116 g, E-factor=18.56 kg/mg, LP=233.01 ug
+[24-Jul-2026 01:53:07] Q=8.8547, r=[0.0198, 0.1695, 73.7294, 0.1779, 5.2841, 30.3013], CO2=-0.5570 g, E-factor=18.77 kg/mg, LP=311.69 ug
+
+========================================================================
+[24-Jul-2026 01:53:07] <strong>NSGA-II GENERATION 3 / 5 COMPLETE</strong>
+[24-Jul-2026 01:53:07] Estimated Time Left (ETA): 10h 58m
+[24-Jul-2026 01:53:07] Master MATLAB RAM Usage: 7.80 GB
+[24-Jul-2026 01:53:07] Current Hypervolume Coverage: 99.11%
+========================================================================
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 02:21:32] Q=5.3922, r=[0.0065, 0.1778, 21.9712, 0.4363, 1.8754, 125.2163], CO2=48.6300 g, E-factor=16.21 kg/mg, LP=1746.31 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 02:24:56] Q=5.7545, r=[0.0065, 0.2488, 16.5239, 0.6085, 0.6586, 126.2300], CO2=61.8777 g, E-factor=16.08 kg/mg, LP=2094.37 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 02:30:44] Q=10.5255, r=[0.0080, 0.6525, 18.4167, 0.2005, 0.2119, 105.0793], CO2=87.6059 g, E-factor=16.17 kg/mg, LP=2727.47 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 02:32:19] Q=30.8850, r=[1.5957, 0.2987, 9.9708, 0.1816, 0.5361, 152.5493], CO2=-1.9857 g, E-factor=18.82 kg/mg, LP=101.44 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 02:50:13] Q=5.1060, r=[0.0064, 0.8718, 15.6424, 1.5772, 1.3296, 18.7163], CO2=18.2512 g, E-factor=17.80 kg/mg, LP=899.22 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 02:52:29] Q=5.5403, r=[0.0067, 0.1907, 16.9868, 0.4282, 0.9876, 122.2490], CO2=44.8539 g, E-factor=16.27 kg/mg, LP=1646.47 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 03:07:03] Q=7.8685, r=[0.0074, 0.2265, 31.4563, 0.4483, 0.6396, 144.0634], CO2=78.2217 g, E-factor=16.02 kg/mg, LP=2516.01 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 03:18:37] Q=67.6279, r=[0.2255, 0.1671, 9.0591, 0.0154, 0.7279, 149.0224], CO2=-2.2614 g, E-factor=18.90 kg/mg, LP=50.00 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 03:22:42] Q=5.9106, r=[0.0068, 0.1963, 5.8339, 0.2496, 1.4381, 146.6053], CO2=57.3896 g, E-factor=16.10 kg/mg, LP=1978.93 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 03:26:00] Q=7.9550, r=[0.0068, 0.2009, 91.7742, 0.4305, 0.0366, 156.2594], CO2=81.1739 g, E-factor=15.99 kg/mg, LP=2595.74 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 03:37:50] Q=16.0808, r=[0.1119, 0.3593, 23.5631, 0.0230, 0.6974, 136.0729], CO2=-1.3655 g, E-factor=18.71 kg/mg, LP=99.30 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 03:49:38] Q=8.7222, r=[0.0099, 0.9423, 19.3435, 0.1593, 1.6123, 128.8528], CO2=61.0612 g, E-factor=16.17 kg/mg, LP=2061.84 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 03:54:00] Q=5.0899, r=[0.0064, 0.1750, 13.7906, 0.1975, 0.4186, 13.5967], CO2=5.5197 g, E-factor=18.62 kg/mg, LP=535.10 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:01:19] Q=6.7048, r=[0.0063, 0.2458, 23.1004, 0.5002, 1.4550, 13.5350], CO2=93.2957 g, E-factor=16.92 kg/mg, LP=2743.18 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:18:27] Q=5.8444, r=[0.0069, 0.1962, 21.0761, 0.3614, 1.0948, 128.0322], CO2=51.4222 g, E-factor=16.18 kg/mg, LP=1819.50 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:19:34] Q=39.7587, r=[0.0431, 0.1602, 6.8859, 0.4316, 0.5475, 158.5191], CO2=38.1047 g, E-factor=16.84 kg/mg, LP=1428.32 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:22:34] Q=5.0331, r=[0.0063, 0.2512, 7.4090, 0.3763, 0.5388, 70.3760], CO2=19.3121 g, E-factor=17.02 kg/mg, LP=965.68 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:31:04] Q=29.5627, r=[0.1249, 0.1596, 18.3369, 0.0169, 0.0720, 157.0568], CO2=-2.0048 g, E-factor=18.82 kg/mg, LP=61.77 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:42:00] Q=5.1288, r=[0.0161, 0.2264, 16.4799, 0.8516, 0.5941, 93.8489], CO2=-2.1857 g, E-factor=18.95 kg/mg, LP=265.00 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:45:22] Q=5.1947, r=[0.0064, 0.5468, 9.0821, 1.7546, 7.2475, 51.6658], CO2=45.7923 g, E-factor=16.50 kg/mg, LP=1646.55 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:53:03] Q=6.1240, r=[0.0796, 0.5909, 12.4103, 0.4748, 0.6616, 115.8475], CO2=-2.0555 g, E-factor=18.90 kg/mg, LP=268.61 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 04:57:29] Q=7.1439, r=[0.0066, 0.1865, 100.0890, 0.5309, 0.1116, 156.7989], CO2=77.9997 g, E-factor=15.97 kg/mg, LP=2517.36 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 05:04:58] Q=5.9141, r=[0.0678, 0.1962, 21.1702, 0.4379, 0.1015, 134.2471], CO2=-1.7134 g, E-factor=18.78 kg/mg, LP=196.06 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 05:10:07] Q=5.1284, r=[0.0065, 0.1854, 54.6103, 0.6082, 1.0162, 163.5240], CO2=32.3858 g, E-factor=16.45 kg/mg, LP=1321.30 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 05:16:12] Q=6.1368, r=[0.0654, 0.4363, 30.5023, 1.0337, 0.5672, 128.1618], CO2=-2.0422 g, E-factor=18.90 kg/mg, LP=267.00 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 05:24:30] Q=5.3319, r=[0.0065, 0.4118, 26.0139, 0.7994, 0.2434, 128.8439], CO2=42.6238 g, E-factor=16.29 kg/mg, LP=1589.16 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 05:28:33] Q=4.9794, r=[0.0063, 1.6948, 7.3729, 17.7919, 16.7099, 9.5821], CO2=23.6349 g, E-factor=18.11 kg/mg, LP=747.79 ug
+[24-Jul-2026 05:57:19] Q=61.2400, r=[0.0080, 0.5909, 124.1028, 4.7478, 6.6161, 115.8475], CO2=111.5127 g, E-factor=17.07 kg/mg, LP=3150.79 ug
+[24-Jul-2026 05:58:11] Q=6.8950, r=[0.0067, 0.4146, 18.8469, 1.1196, 1.0285, 89.9055], CO2=79.8827 g, E-factor=16.10 kg/mg, LP=2544.40 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 06:09:46] Q=110.3115, r=[3.3492, 0.0835, 9.9681, 0.0062, 0.0610, 177.5194], CO2=-2.2156 g, E-factor=18.86 kg/mg, LP=32.68 ug
+
+========================================================================
+[24-Jul-2026 06:09:46] <strong>NSGA-II GENERATION 4 / 5 COMPLETE</strong>
+[24-Jul-2026 06:09:46] Estimated Time Left (ETA): 7h 37m
+[24-Jul-2026 06:09:46] Master MATLAB RAM Usage: 7.80 GB
+[24-Jul-2026 06:09:46] Current Hypervolume Coverage: 99.21%
+========================================================================
+
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 06:20:52] Q=35.5684, r=[1.1984, 0.1780, 13.3931, 0.1784, 0.2055, 170.8907], CO2=-2.0133 g, E-factor=18.81 kg/mg, LP=81.49 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 06:22:21] Q=6.8768, r=[0.0134, 0.2943, 74.6798, 0.4558, 0.2441, 50.6933], CO2=-1.8888 g, E-factor=18.90 kg/mg, LP=297.96 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 06:44:01] Q=7.3885, r=[0.0075, 0.1853, 8.2861, 0.1965, 0.5818, 77.2923], CO2=74.2079 g, E-factor=16.17 kg/mg, LP=2391.78 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 06:52:44] Q=5.5991, r=[0.0065, 0.1865, 60.7470, 0.5957, 0.3148, 159.2564], CO2=55.2237 g, E-factor=16.09 kg/mg, LP=1925.59 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 06:56:07] Q=7.9323, r=[0.0067, 0.2837, 42.3851, 0.2601, 0.0602, 131.1917], CO2=81.4008 g, E-factor=16.02 kg/mg, LP=2595.33 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:09:43] Q=5.1567, r=[0.0073, 0.3112, 13.3484, 0.4526, 0.5661, 21.1950], CO2=0.0452 g, E-factor=18.93 kg/mg, LP=456.06 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:10:53] Q=5.0383, r=[0.0064, 0.4291, 7.5637, 5.2753, 8.6385, 11.5255], CO2=19.1817 g, E-factor=18.15 kg/mg, LP=682.80 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:17:44] Q=6.2915, r=[0.0066, 0.2754, 55.9163, 0.9530, 0.4403, 139.1853], CO2=72.2568 g, E-factor=16.01 kg/mg, LP=2366.83 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:21:49] Q=5.2374, r=[0.0099, 0.2924, 17.0353, 0.3685, 0.8072, 118.1044], CO2=-2.1025 g, E-factor=18.95 kg/mg, LP=330.47 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:29:45] Q=19.7979, r=[0.5147, 0.1075, 8.8352, 0.0400, 0.9900, 175.1947], CO2=-1.7671 g, E-factor=18.78 kg/mg, LP=101.04 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:41:08] Q=8.1648, r=[0.6539, 0.1253, 8.8524, 0.1399, 0.5579, 147.3581], CO2=-2.0065 g, E-factor=18.84 kg/mg, LP=177.71 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:42:37] Q=5.8767, r=[0.0066, 0.2028, 19.1599, 0.6013, 0.8587, 127.9521], CO2=61.7758 g, E-factor=16.08 kg/mg, LP=2091.44 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 07:59:47] Q=20.8722, r=[0.0094, 0.1683, 28.3691, 0.3009, 0.8102, 156.6287], CO2=94.7506 g, E-factor=16.37 kg/mg, LP=2870.41 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 08:04:56] Q=5.1123, r=[0.0065, 0.2475, 19.2114, 0.3716, 0.3180, 141.7670], CO2=20.9399 g, E-factor=16.80 kg/mg, LP=1017.53 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 08:12:22] Q=5.8213, r=[0.0066, 0.1964, 19.7498, 0.3688, 0.7933, 116.4456], CO2=60.1733 g, E-factor=16.11 kg/mg, LP=2047.86 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 08:30:14] Q=5.8489, r=[0.0067, 0.4649, 8.2860, 0.2335, 0.8987, 109.6807], CO2=57.3200 g, E-factor=16.15 kg/mg, LP=1970.72 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 08:34:56] Q=5.6530, r=[0.0066, 0.5398, 18.0766, 0.3475, 0.8238, 81.8471], CO2=54.4511 g, E-factor=16.24 kg/mg, LP=1888.47 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 08:35:44] Q=5.3962, r=[0.0068, 0.1929, 19.0998, 0.2948, 1.5719, 112.6318], CO2=27.1829 g, E-factor=16.66 kg/mg, LP=1178.44 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 08:46:43] Q=5.0787, r=[0.0064, 0.2050, 9.6963, 0.3563, 0.4534, 21.5815], CO2=6.6385 g, E-factor=18.32 kg/mg, LP=616.99 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:01:32] Q=5.4140, r=[0.0067, 0.1931, 23.0900, 0.5729, 0.8273, 134.4007], CO2=36.2711 g, E-factor=16.40 kg/mg, LP=1421.63 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:08:47] Q=6.5578, r=[0.0067, 0.2948, 19.9665, 0.4980, 0.2286, 133.8286], CO2=71.4840 g, E-factor=16.02 kg/mg, LP=2344.86 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:19:05] Q=6.1329, r=[0.0068, 0.4872, 20.9414, 1.0135, 0.6098, 119.2719], CO2=65.2112 g, E-factor=16.08 kg/mg, LP=2177.93 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:20:24] Q=21.6695, r=[0.8529, 0.0971, 10.3381, 0.0552, 0.6055, 165.3649], CO2=-1.9385 g, E-factor=18.81 kg/mg, LP=89.79 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:30:40] Q=6.7861, r=[0.0079, 0.2551, 57.2691, 0.4491, 0.1118, 138.1707], CO2=50.9969 g, E-factor=16.18 kg/mg, LP=1808.79 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:31:04] Q=110.3115, r=[5.9558, 0.0835, 3.1522, 0.0062, 1.0840, 177.5194], CO2=-2.1564 g, E-factor=18.87 kg/mg, LP=38.98 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:54:22] Q=6.1368, r=[0.0065, 1.3798, 30.5023, 3.2687, 0.5672, 128.1618], CO2=73.6106 g, E-factor=16.03 kg/mg, LP=2398.00 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 09:59:21] Q=18.7022, r=[0.0214, 0.6205, 37.6465, 0.1385, 3.2083, 134.2471], CO2=52.3329 g, E-factor=16.47 kg/mg, LP=1810.38 ug
+Sample Time = 1.0
+<strong>Formulating Optimization Problem...</strong>
+<strong>Solving Optimization Problem...</strong>
+[24-Jul-2026 10:10:41] Q=15.9160, r=[0.0063, 0.2512, 2.3429, 0.3763, 0.5388, 70.3760], CO2=100.9307 g, E-factor=16.60 kg/mg, LP=2982.35 ug
+[24-Jul-2026 10:11:14] Q=2.5156, r=[0.0214, 0.2009, 91.7742, 0.4305, 0.1159, 156.2594], CO2=-1.8180 g, E-factor=18.82 kg/mg, LP=285.28 ug
+[24-Jul-2026 10:14:32] Q=6.1240, r=[0.0080, 0.5909, 12.4103, 1.5014, 0.6616, 115.8475], CO2=15.6312 g, E-factor=17.17 kg/mg, LP=870.54 ug
+
+========================================================================
+[24-Jul-2026 10:14:32] <strong>NSGA-II GENERATION 5 / 5 COMPLETE</strong>
+[24-Jul-2026 10:14:32] Estimated Time Left (ETA): 3h 52m
+[24-Jul-2026 10:14:32] Master MATLAB RAM Usage: 7.81 GB
+[24-Jul-2026 10:14:32] Current Hypervolume Coverage: 99.22%
+========================================================================
+
+[24-Jul-2026 10:14:34] <strong>NSGA-II 2D Optimization completed in 19.34 hours!</strong>
+[24-Jul-2026 10:14:34] <strong>Pareto Solutions saved to NSGA2_Direct_Pareto_2D_v3.xlsx</strong>
