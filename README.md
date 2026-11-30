@@ -15,7 +15,7 @@ The code tunes the seven weights `x = [q1, r1, ..., r6]` of a dynamic matrix con
 | File | Purpose |
 |---|---|
 | `MoM_Model.m`, `DMC.m`, `Closed_Loop.slx`, `sim_data.mat` | Plant model (method of moments), DMC and closed-loop Simulink model |
-| `objective_evaluation.m` | Simulates one tuning over the 24 h scenario and returns f1, f2, f3 |
+| `objective_evaluation.m` | Function that evaluates the three objectives f1, f2, f3 for one DMC tuning by simulating the 24 h closed-loop scenario; called by NSGA-II and TS-EMO |
 | `s00_single_Q_R_run.m`, `post_sim_visual.m` | Runs and plots one tuning (e.g. the baseline or a selected tuning, Section 4.4) |
 | `NSGAII_Main_2D.m`, `NSGAII_Main_Continue_2D.m` | NSGA-II (`gamultiobj`), two objectives: start / resume |
 | `TSEMO_Main_2D.m`, `TSEMO_Main_Continue_2D.m` | TS-EMO, two objectives: start / resume |
