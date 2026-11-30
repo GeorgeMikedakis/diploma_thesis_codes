@@ -12,7 +12,7 @@ authors:
   - family-names: Sarimveis
     given-names: Haralambos
     affiliation: "School of Chemical Engineering, National Technical University of Athens"
-doi: "10.5281/zenodo.24593021"
+doi: "10.5281/zenodo.24593020"
 repository-code: "https://github.com/GeorgiosMikedakis/ssbd-mpc-tuning-agnp"
 version: "1.0"
 date-released: "2026-11-27"
