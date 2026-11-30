@@ -12,7 +12,8 @@ authors:
   - family-names: Sarimveis
     given-names: Haralambos
     affiliation: "School of Chemical Engineering, National Technical University of Athens"
-repository-code: "https://github.com/GeorgeMikedakis/diploma_thesis_codes"
+doi: "10.5281/zenodo.24593021"
+repository-code: "https://github.com/GeorgiosMikedakis/diploma_thesis_codes"
 version: "1.0"
 date-released: "2026-11-27"
 keywords:
